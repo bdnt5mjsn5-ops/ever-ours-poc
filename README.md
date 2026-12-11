@@ -1,6 +1,6 @@
 # Ever Ours · POC-01
 
-Ever Ours is a disposable prototype for checking whether a small website can be hosted free on GitHub Pages and installed on two iPhone 14 devices. Version **v0.0.1** uses plain HTML, CSS and JavaScript. The browser loads all assets from the same site, including Manrope and the app icons.
+Ever Ours is a disposable prototype for checking whether a small website can be hosted free on GitHub Pages and installed on two iPhone 14 devices. Version **v0.0.2** uses plain HTML, CSS and JavaScript. The browser loads all assets from the same site, including Manrope and the app icons.
 
 ## Publish with GitHub Pages
 
@@ -18,12 +18,21 @@ Complete the following on each phone, using the same published HTTPS address.
 
 1. Open the site in **Safari** and go to **Home**.
 2. Open Safari's **Share** menu and choose **Add to Home Screen**. If you see **Open as Web App**, turn it on. Tap **Add**. Safari menu labels and placement can vary by iOS version. If the action is missing, scroll down in the Share menu and check **Edit Actions**.
-3. Launch **Ever Ours** from its Home Screen icon. Confirm that the icon has a burgundy background with two overlapping circles. Open **Settings** and confirm that the version is **v0.0.1**, standalone mode is **Detected**, and the viewport and connection status are visible.
+3. Launch **Ever Ours** from its Home Screen icon. Confirm that the icon has a burgundy background with two overlapping circles. Open **Settings** and confirm that the version is **v0.0.2**, standalone mode is **Detected**, and the viewport and connection status are visible.
 4. Open **Dates**. Tap **Add idea** with an empty field and confirm that the validation message appears. Type a fictional idea and submit it. Confirm the idea appears, and check that the field and button remain reachable while the keyboard is open.
 5. Refresh the site in Safari and check that the added idea is gone. Check the other phone independently. An idea added on one phone should never appear on the other.
 6. Record each phone's iOS version, whether the icon appeared, whether launch from the icon reported standalone mode, and any problems with the layout or keyboard.
 
 [Apple’s iPhone web app instructions](https://support.apple.com/guide/iphone/bookmark-a-website-iph42ab2f3a7/ios)
+
+## Test a deployment update on existing installations
+
+This experiment checks whether both iPhone 14 devices receive v0.0.2 through GitHub Pages using their existing Ever Ours Home Screen icons.
+
+1. Before merging, open Ever Ours from the existing Home Screen icon on each phone. Record the version shown in **Settings** as the baseline.
+2. After merging, wait for the GitHub Pages deployment to finish. Open the published site in a regular Safari tab and confirm that **Settings** shows **v0.0.2** and **Home** shows **Every little moment matters.** This confirms the new content is being served.
+3. On each phone, use the existing Home Screen icon. Confirm the new reminder, the new version, and **Standalone mode · Detected**. Keep the existing installation in place.
+4. If a phone still shows the old content, record that result. Close the web app from the iPhone App Switcher and reopen it from the same icon. Record whether it updated on first launch, after reopening, or was still showing the old content. Note the iOS version and the time of each check. Browser and GitHub Pages caching can delay updates.
 
 ## Prototype behavior
 
